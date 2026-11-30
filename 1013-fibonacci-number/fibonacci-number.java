@@ -1,14 +1,13 @@
 class Solution {
     public int fib(int n) {
-        int[] dp = new int[n+1];
-        Arrays.fill(dp, -1);
-        return fib(n, dp);
-    }
-    private int fib(int n, int[] dp){
         if(n<2)
         return n;
-        else if(dp[n] != -1)
-        return dp[n];
-        return dp[n] = fib(n-1, dp) + fib(n-2, dp);
+        int a = 1, b = 1;
+        for(int i=2;i<n;i++){
+            int c = a+b;
+            a=b;
+            b=c;
+        }
+        return b;
     }
 }
