@@ -21,7 +21,7 @@ class Solution {
                     char[] cur = curr.toCharArray();
 
                     for (char c : avail) {
-                        if(cur[i] == c) continue;
+                        //if(cur[i] == c) continue;
                         cur[i] = c;
                         String next = new String(cur);
                         if (bankSet.contains(next) && !visited.contains(next)) {
